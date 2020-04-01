@@ -14,5 +14,5 @@ The are no ads or analytics.
 
 ## Your Consent
 
-By using our site or apps, you consent to our privacy policy.
+By using our app, you consent to our privacy policy.
 
